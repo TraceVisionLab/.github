@@ -22,7 +22,7 @@
 
 | 项目 | 说明 | 荣誉 |
 | --- | --- | --- |
-| [bayhack-security](https://github.com/TraceVisionLab/bayhack-security) | TraceScope Vision：Jetson Nano + RK3568 双边缘设备、OSNet 人物建档、FastAPI 后端、React H5 与 3D 数字孪生 | 大湾区黑客松 BayHack 2026 企业原生 AI 共创奖、落地潜力奖、生活方式奖、硬件奖 |
+| [bayhack-security](https://github.com/TraceVisionLab/bayhack-security) | TraceScope Vision：Jetson Nano + RK3568 双边缘设备、OSNet 人物建档、FastAPI 后端、React H5 与 3D 数字孪生 · [在线演示](https://tracevisionlab.github.io/bayhack-security/) | 大湾区黑客松 BayHack 2026 企业原生 AI 共创奖、落地潜力奖、生活方式奖、硬件奖 |
 | [partrace-vision](https://github.com/TraceVisionLab/partrace-vision) | 驿站追迹 ParTrace Vision：Android 管理员端 + Agent + 后端 + 视觉算法的 AI 事件溯源助手 | Anker 首届黑客松挑战赛智能安防赛道冠军 |
 
 ## 共创团队
